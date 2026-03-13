@@ -1,0 +1,90 @@
+{
+    "actions": [],
+    "allow_rename": 1,
+    "creation": "2026-03-12 15:33:56.342137",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "section_break_rowz",
+        "amended_from",
+        "question",
+        "options",
+        "voter"
+    ],
+    "fields": [
+        {
+            "fieldname": "section_break_rowz",
+            "fieldtype": "Section Break"
+        },
+        {
+            "fieldname": "amended_from",
+            "fieldtype": "Link",
+            "label": "Amended From",
+            "no_copy": 1,
+            "options": "Create Voting",
+            "print_hide": 1,
+            "read_only": 1,
+            "search_index": 1
+        },
+        {
+            "fieldname": "question",
+            "fieldtype": "Data",
+            "label": "Question",
+            "read_only": 0
+        },
+        {
+            "fieldname": "options",
+            "fieldtype": "Select",
+            "label": "Options",
+            "reqd": 1
+        },
+        {
+            "fieldname": "voter",
+            "fieldtype": "Link",
+            "label": "Voter",
+            "options": "User"
+        }
+    ],
+    "grid_page_length": 50,
+    "index_web_pages_for_search": 1,
+    "is_submittable": 1,
+    "links": [],
+    "modified": "2026-03-12 15:37:15.583551",
+    "modified_by": "Administrator",
+    "module": "VOTE POLLING",
+    "name": "Create Voting",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "submit": 1,
+            "write": 1
+        },
+        {
+            "create": 1,
+            "read": 1,
+            "write": 1,
+            "submit": 1,
+            "role": "Voter",
+            "if_owner": 1
+        },
+        {
+            "create": 1,
+            "read": 1,
+            "role": "Polling Manager"
+        }
+    ],
+    "row_format": "Dynamic",
+    "rows_threshold_for_grid_search": 20,
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": []
+}
